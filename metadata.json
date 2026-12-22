@@ -1,0 +1,6 @@
+{
+  "name": "Academy of Champions: CyberBattle",
+  "description": "Arena kuis dan kompetisi kolaboratif kelas bergaya Academy of Champions untuk IFP dan laptop dengan mode multiplayer real-time, Rapid Buzzer, Pair Duel, leaderboard distrik, dan bank 80 soal Informatika Bab 8.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
